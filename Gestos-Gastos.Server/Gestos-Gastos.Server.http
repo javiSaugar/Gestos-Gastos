@@ -1,0 +1,6 @@
+@Gestos_Gastos.Server_HostAddress = http://localhost:5157
+
+GET {{Gestos_Gastos.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
